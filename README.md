@@ -1,17 +1,15 @@
-<h1 align="center">✨Some tired and unfortunately existing fullstack developer✨</h1>
+<div align="center">
 
-<p align="center">
-  please give me some time to sleep and drink energy drinks
-</p>
+  <h1>✨ Tired and, unfortunately, existing fullstack developer ✨</h1>
 
-<h2 align="center">My stack</h2> 
+  <br />
 
-<p align="center">
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" style="border-radius: 0px;"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" style="border-radius: 0px;"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="border-radius: 0px;"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" style="border-radius: 0px;"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="border-radius: 0px;"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" style="border-radius: 0px;"></code>
-  <p align="center">...and more</p>
-</p>
+  <h3>🛠 Tech Stack & Tools</h3>
+
+  <p>
+    <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,django,postgres,docker,linux,vscode&theme=dark" alt="Tech Stack" />
+  </p>
+
+  <p><i>...and more</i></p>
+
+</div>

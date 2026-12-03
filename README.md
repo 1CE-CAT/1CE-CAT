@@ -1,15 +1,15 @@
 <div align="center">
 
-  <h1>✨ Tired and, unfortunately, existing fullstack developer ✨</h1>
+### ✨ Tired and unfortunately existing fullstack developer ✨
 
-  <br />
+*Give me time to sleep and drink energy drinks*
 
-  <h3>🛠 Tech Stack & Tools</h3>
+<br />
 
-  <p>
-    <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,django,postgres,docker,linux,vscode&theme=dark" alt="Tech Stack" />
-  </p>
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,spring,react,django,postgres,docker,linux,vscode&theme=dark" alt="My Tech Stack" />
 
-  <p><i>...and more</i></p>
+<br />
+
+*...and more*
 
 </div>
